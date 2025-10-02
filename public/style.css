@@ -1,0 +1,153 @@
+/* ========== Global Reset ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9fafb;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* ========== Container ========== */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== Heading ========== */
+h1,
+h2,
+h3 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+/* ========== Buttons ========== */
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin: 6px 0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+
+.inline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ========== Alert ========== */
+.alert {
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.btn-primary {
+    background-color: #2b8edf;
+    color: #fff;
+    border: transparent;
+    height: 42.39px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #1093ff;
+}
+
+.btn-secondary {
+    background-color: #4ad84f;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #74df7a;
+}
+
+.btn-danger {
+    background-color: #ee5757;
+    color: #fff;
+    cursor: pointer;
+    border: transparent;
+    height: 42.39px;
+}
+
+.btn-danger:hover {
+    background-color: #f36f6f;
+}
+
+/* ========== Table ========== */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.table th {
+    background: #f1f5f9;
+    font-weight: 600;
+}
+
+.table tr:hover {
+    background: #f9f9f9;
+}
+
+/* ========== Form ========== */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #555;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #2398f8;
+    box-shadow: 0 0 5px rgba(108, 178, 235, 0.4);
+}
